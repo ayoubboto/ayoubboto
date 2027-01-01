@@ -2,7 +2,7 @@
 
 # Ayoub
 
-Systems administrator in Morocco. I run infrastructure for online gaming communities and build open-source tools for Discord and the web.
+I run infrastructure for online gaming communities and build open-source tools for Discord and the web.
 
 ## Infrastructure
 
